@@ -3,6 +3,6 @@ using namespace std;
 
 int main()
 {
-    cout<<"Git version 2";
+    cout<<"Git version 3";
     return 0;
 }
